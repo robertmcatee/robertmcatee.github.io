@@ -4,7 +4,7 @@ title: Projects
 
 # Projects
 
-A shelf of the work — current pieces first, then the smaller tools that stay in service.
+A shelf of the work — the flagship pieces, finished and public.
 
 ## ShellBeacon Telemetry
 
@@ -32,14 +32,6 @@ The lineage of Kajukenbo, charted: more than ten thousand practitioners and the 
 
 ## cenzontle.us
 
-A Raspberry Pi Zero W in San Antonio that weighs less than a kilobyte at the front door — a member of the [1kb.club](https://1kb.club/). Home of the KJ5GBY station page and a small blog.
+A Raspberry Pi Zero W in San Antonio that weighs less than a kilobyte at the front door — a member of the [1kb.club](https://1kb.club/). Home of the KJ5GBY station page and my project log.
 
-[cenzontle.us](https://www.cenzontle.us/) · [The blog](https://www.cenzontle.us/a/)
-
-## Also on the shelf
-
-**[Saigo](https://github.com/robertmcatee/saigo)** — a simple encryption toolkit written in Go.
-
-**[Grand Grimoire](https://github.com/robertmcatee/grand-grimoire)** — my recipes, kept as a grimoire.
-
-**[Guile Web Server Example](https://github.com/robertmcatee/guile-web-server-example)** — a working example of a website written and hosted in Guile Scheme.
+The full project log, hobbies and all, lives at [cenzontle.us/a/](https://www.cenzontle.us/a/) — everything else I build is documented there.
