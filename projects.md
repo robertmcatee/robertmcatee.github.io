@@ -18,6 +18,12 @@ The living register of the College of Arms of Bexar — *Registrum Armorum San A
 
 [The Roll](/bexarcollegeofarms/) · [Source](https://github.com/robertmcatee/bexarcollegeofarms)
 
+## Armorial Record Format
+
+An open data standard for coats of arms: the achievement as structured data, the blazon as a generated view, and corrections carried as a verifiable chain of superseding records. Draft 0.1, CC BY 4.0. First adopted by the College of Arms of Bexar, whose Roll of Arms is kept as 31 records in the format.
+
+[Specification and source](https://github.com/robertmcatee/armorial-record-format) · [The Roll's records](/bexarcollegeofarms/records.html)
+
 ## Cozy Cats: Cat Sort Puzzle
 
 A paid Android puzzle game — sort the cats, cozy up. In production on Google Play since October 2026.
