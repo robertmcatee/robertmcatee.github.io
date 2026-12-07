@@ -24,6 +24,12 @@ An open data standard for coats of arms: the achievement as structured data, the
 
 [Specification and source](https://github.com/robertmcatee/armorial-record-format) · [The Roll's records](/bexarcollegeofarms/records.html)
 
+## Is the Government Funded?
+
+A clean appropriations tracker with no ads and no commentary: whether the government is funded, when funding runs out, and where each of the twelve regular spending bills stands — including the Judiciary, funded inside Financial Services and General Government. It updates itself hourly from the primary record, the Government Publishing Office's Bill Status files behind Congress.gov.
+
+[The tracker](/funding/) · [Source](https://github.com/robertmcatee/funding)
+
 ## Cozy Cats: Cat Sort Puzzle
 
 A paid Android puzzle game — sort the cats, cozy up. In production on Google Play since October 2026.
