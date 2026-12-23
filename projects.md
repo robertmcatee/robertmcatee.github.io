@@ -24,6 +24,12 @@ An open data standard for coats of arms: the achievement as structured data, the
 
 [Specification and source](https://github.com/robertmcatee/armorial-record-format) · [The Roll's records](/bexarcollegeofarms/records.html)
 
+## Tobacco Serif
+
+A revival of the Pica Roman No. 1 of Binny & Ronaldson — the American Roman shown in the first type specimen book printed in the United States (Philadelphia, 1812) — drawn from the leaves of the specimen itself. Four styles: Regular, Italic, Bold, and Bold Italic. Version 0.5, free for personal use.
+
+[The tobacco page](/tobacco/) · [Source](https://github.com/robertmcatee/tobacco)
+
 ## Is the Government Funded?
 
 A clean appropriations tracker with no ads and no commentary: whether the government is funded, when funding runs out, and where each of the twelve regular spending bills stands — including the Judiciary, funded inside Financial Services and General Government. It updates itself hourly from the primary record, the Government Publishing Office's Bill Status files behind Congress.gov.
