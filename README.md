@@ -30,6 +30,9 @@
     <p>
         Work: <a href="/projects">Projects</a> — the shelf of current pieces.
     </p>
+    <p>
+        Writing: <a href="/blog">The Log</a> — the project log.
+    </p>
     <div style="clear: both;"></div>
 </div>
 
