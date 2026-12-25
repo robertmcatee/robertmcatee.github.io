@@ -31,7 +31,7 @@
         Work: <a href="/projects">Projects</a>
     </p>
     <p>
-        Writing: <a href="/blog">The Log</a>
+        Writing: <a href="/log">The Log</a>
     </p>
     <div style="clear: both;"></div>
 </div>
