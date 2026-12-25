@@ -28,10 +28,10 @@
         <a class="url" rel="me" href="https://x.com/RobertMcAtee">𝕏</a>
     </p>
     <p>
-        Work: <a href="/projects">Projects</a> — the shelf of current pieces.
+        Work: <a href="/projects">Projects</a>
     </p>
     <p>
-        Writing: <a href="/blog">The Log</a> — the project log.
+        Writing: <a href="/blog">The Log</a>
     </p>
     <div style="clear: both;"></div>
 </div>
