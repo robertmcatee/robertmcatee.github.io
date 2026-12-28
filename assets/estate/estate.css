@@ -10,7 +10,7 @@
 @font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.ttf') format('truetype');font-weight:700;font-style:italic;font-display:swap}
 
 /* The raised C in MᶜAtee — capital C form, 0.58 size, lift 0.40 of its own size */
-.mc{font-size:.58em;position:relative;top:-.40em;margin-right:-.10em}
+.mc{font-size:.44em;position:relative;top:-.72em;margin-right:-.14em}
 
 /* The house ribbon */
 .estate-ribbon{background:#86160E;color:#BC8A4A;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;display:flex;justify-content:space-between;align-items:center;padding:7px 14px;font-size:13.5px;line-height:1.4}
