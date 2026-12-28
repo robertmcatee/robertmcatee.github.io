@@ -4,10 +4,10 @@
    Livery pair of record (2026-12-27): gules #86160E, or #BC8A4A. */
 
 /* Tobacco Serif — the house face (WOFF2 first, OTF behind it) */
-@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Regular-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Regular-0.5.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Italic-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Italic-0.5.otf') format('opentype');font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Bold-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Bold-0.5.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.otf') format('opentype');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Regular-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Regular-0.5.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Italic-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Italic-0.5.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Bold-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Bold-0.5.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.ttf') format('truetype');font-weight:700;font-style:italic;font-display:swap}
 
 /* The raised C in MᶜAtee — capital C form, 0.58 size, lift 0.40 of its own size */
 .mc{font-size:.58em;position:relative;top:-.40em;margin-right:-.10em}
