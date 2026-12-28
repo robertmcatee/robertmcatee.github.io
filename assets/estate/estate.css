@@ -1,0 +1,29 @@
+/* The McAtee estate kit — one source for the shared blocks.
+   Every robertmcatee.net page links this file; a page carrying a local
+   copy of any block below is a violation (see STANDARDS-QC.md).
+   Livery pair of record (2026-12-27): gules #86160E, or #BC8A4A. */
+
+/* Tobacco Serif — the house face (WOFF2 first, OTF behind it) */
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Regular-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Regular-0.5.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Italic-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Italic-0.5.otf') format('opentype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-Bold-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-Bold-0.5.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Tobacco Serif';src:url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.woff2') format('woff2'),url('/assets/fonts/TobaccoSerif-BoldItalic-0.5.otf') format('opentype');font-weight:700;font-style:italic;font-display:swap}
+
+/* The raised C in MᶜAtee — capital C form, 0.58 size, lift 0.40 of its own size */
+.mc{font-size:.58em;position:relative;top:-.40em;margin-right:-.10em}
+
+/* The house ribbon */
+.estate-ribbon{background:#86160E;color:#BC8A4A;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;display:flex;justify-content:space-between;align-items:center;padding:7px 14px;font-size:13.5px;line-height:1.4}
+.estate-ribbon a{color:#BC8A4A;text-decoration:none}
+.estate-ribbon .estate-ribbon-door{letter-spacing:.14em}
+.estate-ribbon .estate-ribbon-stop{margin-left:16px}
+.estate-ribbon--georgia{font-family:Georgia,'Times New Roman',serif}
+
+/* The grouped footer map */
+.estate-footer{border-top:1.5px solid #c9ba98;margin-top:44px;padding:18px 2px 8px;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;color:#33241a;font-size:13.5px;line-height:1.45}
+.estate-footer-groups{display:flex;flex-wrap:wrap;gap:12px 28px}
+.estate-footer-group{min-width:118px}
+.estate-footer-title{font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px}
+.estate-footer-link{color:#33241a;text-decoration:none;display:block;padding:1.5px 0}
+.estate-colophon{margin:16px 0 4px;padding-top:10px;border-top:1px solid #c9ba98;text-align:center;color:#7a6a55}
+.estate-colophon-link{color:#33241a}
