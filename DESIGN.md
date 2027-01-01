@@ -1,0 +1,90 @@
+# The Card (robertmcatee.net) — Design Specification
+
+Live at https://robertmcatee.net/ · Repo: `robertmcatee/robertmcatee.github.io` ·
+The page is the static `index.html` at the repo root. This repo also holds
+the estate kit itself: `assets/estate/estate.css` and `assets/estate/estate.js`,
+served at https://robertmcatee.net/assets/estate/.
+
+## Register
+
+The Card — the estate's front door. Record ground and ink, livery band,
+Tobacco Serif display. By rule it carries **no estate ribbon and no grouped
+footer**; from the kit it takes fonts and the `.mc` raised-C only.
+
+## Colours (as coded in `index.html`)
+
+| Token / role | Value | Use |
+|---|---|---|
+| Livery gules | `#86160E` | Top band ground, name, link text, photo outline |
+| Livery or (gold) | `#BC8A4A` | Band text, photo border, fusils, rule, link underlines |
+| Record paper | `#f7f1e1` | `body` ground |
+| Record tile | `#fdfaf1` | `.card` ground |
+| Record ink | `#33241a` | `body` text |
+| Record muted | `#7a6a55` | Handle, place, foot text |
+| Record border | `#c9ba98` | Link separators, foot top border |
+
+The Card's code uses the **consolidated livery pair of 2026-12-27 —
+gules `#86160E` / or `#BC8A4A`** — the same pair the kit's ribbon carries.
+It does not use the retired pair (burgundy `#58111A` / goldenrod `#DAA520`)
+named in the Style of Record's palette table. That retired pair survives
+in this repo only in `assets/css/style.scss` (see Kit status).
+
+## Fonts
+
+- **Tobacco Serif** — from the kit only: `index.html` links
+  `/assets/estate/estate.css`, whose `@font-face` set serves WOFF2 first,
+  then TTF, from `/assets/fonts/` (Regular, Italic, Bold, Bold Italic).
+  Used on the page for the band, the name, and the foot
+  (`'Tobacco Serif', Georgia, 'Times New Roman', serif`).
+- **Georgia** stack (`Georgia, 'Times New Roman', serif`) — `body` text.
+- The raised C is the kit's `.mc` span
+  (`.mc{font-size:.44em;position:relative;top:-.72em;margin-right:-.14em}`),
+  used in the band (`ROBERT MᶜATEE`) and the name (`Robert MᶜAtee`).
+  `<title>` and meta use the ᶜ character itself.
+
+## Load-bearing layout rules (as coded)
+
+- `.card`: max-width 430px, centred, `min-height: 100vh`, tile ground on
+  the paper body — a single calling-card column at every width.
+- `.band`: the card's own top band — gules ground, or text, Tobacco Serif,
+  13.5px, padding 7px 14px, name letter-spaced .14em. It carries the name
+  only: no Projects / The Log stops. It is local CSS in `index.html`,
+  styled with the same values as the kit ribbon, and it is not the
+  estate ribbon (no `data-estate-ribbon` placeholder, `estate.js` is
+  not loaded).
+- Photo: 132×132px circle, 3px or border plus a 1.5px gules outline
+  offset 3px.
+- Name: 36px Tobacco Serif, gules, `white-space: nowrap`.
+- Ornament: four fusil glyphs (`◆`) in or, letter-spacing .55em; rule
+  1.5px or, width 62%.
+- Links: gules text, no underline, 1px or bottom border; separators in
+  Record border colour.
+- QR block: 104×104px, `/qr-code.png`.
+- `.foot`: the motto `INCEPTO NE DESISTAM` alone — Tobacco Serif, muted,
+  12.5px, letter-spacing .14em, over a 1px Record-border top rule. This is
+  the card's own foot, not the grouped footer map.
+
+## Kit status
+
+- `index.html`: kit-conformant. It links `estate.css` only (not
+  `estate.js`), carries no local `@font-face`, no local `.mc`, no ribbon
+  markup, and no footer map. Verified in the local code and in the live
+  HTML, 2027-01-01.
+- **Local copy elsewhere in this repo:** `assets/css/style.scss` — the
+  stylesheet for the Jekyll theme named in `_config.yml`
+  (`theme: jekyll-theme-hacker`) — carries its own local `@font-face`
+  set for Tobacco Serif (all four styles, OTF only, from
+  `/assets/fonts/`) and body rules in the retired livery
+  (`background: #58111A`, `color: goldenrod`, both `!important`).
+  `index.html` does not link that stylesheet, so the Card never renders
+  it; it stands in the repo as a local copy of a kit block and as the
+  last surface using the retired pair.
+
+## Dark mode
+
+None on the Card. No `prefers-color-scheme` rules and no
+`color-scheme` meta in `index.html` or in the kit CSS it loads.
+
+---
+
+Design changes are made in this file first, then in code.
