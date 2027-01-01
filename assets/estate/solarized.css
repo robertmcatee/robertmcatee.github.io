@@ -1,0 +1,66 @@
+/* solarized.css — the Workshop kit.
+
+   The one source for the Workshop register's design layer (Solarized),
+   kept beside estate.css in the estate kit. A design change is made
+   here first, then in the surfaces.
+
+   Ruled 2027-01-01: the Workshop font is the station's monospace stack
+   everywhere, prose included — "the bench voice":
+     ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace
+
+   Themes: dark is the default (:root carries the dark values); the
+   light theme remaps the semantic aliases under
+   html[data-theme="light"]. The toggle is one pill button (#theme,
+   emoji sun/moon) and the choice is a saved preference,
+   localStorage "shellbeacon-theme", shared by the station and control
+   pages.
+
+   Surfaces:
+   - The public ShellBeacon page (robertmcatee.net/shellbeacon) links
+     this file for its design layer and keeps only page-specific
+     overrides locally.
+   - The KJ5GBY station and control pages (cenzontle.us, generated on
+     the Pi) cannot depend on an external file: their generators embed
+     a stamped copy of the core below, followed by each surface's own
+     extras. ~/workspace/estate/sweep.py diffs the stamped copies
+     against this file.
+   - Saigo is one offline file by design; its copy is re-stamped in
+     place from this file (see saigo/DESIGN.md).
+
+   The core below is the shared block of the ShellBeacon design
+   system, taken from the live unified block on 2027-01-01. */
+:root, html[data-theme="dark"] {
+  --base03:#002b36; --base02:#073642; --base01:#586e75; --base00:#657b83;
+  --base0:#839496; --base1:#93a1a1; --base2:#eee8d5; --base3:#fdf6e3;
+  --accent:#268bd2; --accent2:#2aa198; --yellow:#b58900;
+  --hot:#cb4b16; --good:#859900; --bad:#dc322f;
+  --bg:var(--base03); --panel:var(--base02); --ink:var(--base0);
+  --head:var(--base1); --line:var(--base01); --muted:var(--base01);
+}
+html[data-theme="light"] {
+  --bg:var(--base3); --panel:var(--base2); --ink:var(--base00);
+  --head:var(--base01); --line:var(--base1); --muted:var(--base0);
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font-family:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+  font-size:15px; line-height:1.5; }
+main { max-width:760px; margin:0 auto; padding:28px 18px 40px; }
+header.top { display:flex; justify-content:space-between; align-items:flex-start;
+  gap:12px; border-bottom:2px solid var(--line); padding-bottom:12px; }
+h1 { margin:0; font-size:34px; letter-spacing:.12em; color:var(--head); font-weight:700; }
+.sub { color:var(--accent2); letter-spacing:.08em; margin-top:2px; }
+button { background:var(--bg); color:var(--head); border:1px solid var(--accent2);
+  border-radius:0; font:inherit; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+button#theme { background:var(--panel); border:1px solid var(--line); color:var(--head);
+  border-radius:999px; font-size:17px; line-height:1.2; padding:4px 12px; flex:none; }
+button#theme:hover { border-color:var(--accent); }
+section, .card { border:1px solid var(--line); background:var(--panel);
+  border-radius:0; padding:14px 16px; margin-top:18px; }
+h2 { margin:0 0 10px; font-size:12px; letter-spacing:.22em; color:var(--head);
+  border-bottom:1px solid var(--line); padding-bottom:6px; font-weight:700; }
+.dim { color:var(--muted); font-size:13px; }
+a { color:var(--accent); }
+footer { margin-top:22px; font-size:13px; color:var(--muted);
+  border-top:1px solid var(--line); padding-top:10px; }
