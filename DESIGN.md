@@ -139,10 +139,37 @@ in this repo only in `assets/css/style.scss` (see Kit status).
   it; it stands in the repo as a local copy of a kit block and as the
   last surface using the retired pair.
 
-## Dark mode
+## Night scheme (pilot)
 
-None on the Card. No `prefers-color-scheme` rules and no
-`color-scheme` meta in `index.html` or in the kit CSS it loads.
+Approved by Robert, 2027-01-02, as a pilot on the Card only. The
+mechanism is a single `@media (prefers-color-scheme: dark)` block in
+the page's local `<style>` — no toggle, no JavaScript; the page
+follows the visitor's own setting. The light scheme is untouched:
+outside that block the CSS is byte-for-byte what it was.
+
+| Night token / role | Value | Light counterpart |
+|---|---|---|
+| Page ground (`body` background) | `#171009` | Record paper `#f7f1e1` |
+| Card tile (`.card` background) | `#241a12` | Record tile `#fdfaf1` |
+| Ink (`body` text colour, the name) | `#f7f1e1` | Record ink `#33241a` |
+| Muted (the handle) | `#b39b72` | Record muted `#7a6a55` |
+| Rules and separators (the hairline rules, the middot separators) | `#8a7a58` | Record border `#c9ba98` |
+
+Two rules govern the livery at night:
+
+- **Crimson survives as filled ground only** — the band and the Save
+  contact button keep their gules ground and gold lettering,
+  unchanged. **Crimson text becomes gold** (`#BC8A4A`) on the night
+  ground, because gules `#86160E` on the night tile is ~1.6:1 and
+  illegible: the links, the "San Antonio, Texas" line, and the motto
+  all take gold. Gold itself never changes, and neither does the
+  portrait's gold ring.
+- **The QR code keeps its dark-on-light form** for scannability: at
+  night the QR image sits on a paper plate — background `#fdfaf1`,
+  padding 8px, border-radius 4px — a printed chip on the dark card.
+  Light-mode QR styling is unchanged.
+
+`theme-color` stays `#86160E`: the band is crimson in both schemes.
 
 ---
 
