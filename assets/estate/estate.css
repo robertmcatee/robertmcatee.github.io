@@ -13,9 +13,10 @@
 .mc{font-size:.44em;position:relative;top:-.72em;margin-right:-.14em}
 
 /* The house ribbon */
-.estate-ribbon{background:#86160E;color:#BC8A4A;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;display:flex;justify-content:space-between;align-items:center;padding:7px 14px;font-size:13.5px;line-height:1.4}
+.estate-ribbon{background:#86160E;color:#BC8A4A;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;display:flex;justify-content:space-between;align-items:center;padding:12px 14px;font-size:15.5px;line-height:1.4}
 .estate-ribbon a{color:#BC8A4A;text-decoration:none}
-.estate-ribbon .estate-ribbon-door{letter-spacing:.14em}
+.estate-ribbon a:hover{text-decoration:underline}
+.estate-ribbon .estate-ribbon-door{letter-spacing:.02em}
 .estate-ribbon .estate-ribbon-stop{margin-left:16px}
 .estate-ribbon--georgia{font-family:Georgia,'Times New Roman',serif}
 
