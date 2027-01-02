@@ -139,13 +139,18 @@ in this repo only in `assets/css/style.scss` (see Kit status).
   it; it stands in the repo as a local copy of a kit block and as the
   last surface using the retired pair.
 
-## Night scheme (pilot)
+## Night scheme
 
-Approved by Robert, 2027-01-02, as a pilot on the Card only. The
-mechanism is a single `@media (prefers-color-scheme: dark)` block in
-the page's local `<style>` — no toggle, no JavaScript; the page
-follows the visitor's own setting. The light scheme is untouched:
-outside that block the CSS is byte-for-byte what it was.
+The Card instances the Record register's canon night scheme
+(Style of Record, "The night scheme," ruled 2027-01-02). It began as
+a pilot on this page, approved by Robert that day ("Looks good
+proceed"); on his approval it was written into the canon and applied
+across the Record register, and this page's values are the canon
+values. The mechanism is a single
+`@media (prefers-color-scheme: dark)` block in the page's local
+`<style>` — no toggle, no JavaScript; the page follows the visitor's
+own setting. The light scheme is untouched: outside that block the
+CSS is byte-for-byte what it was.
 
 | Night token / role | Value | Light counterpart |
 |---|---|---|

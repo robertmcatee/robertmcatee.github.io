@@ -28,3 +28,15 @@
 .estate-footer-link{color:#33241a;text-decoration:none;display:block;padding:1.5px 0}
 .estate-colophon{margin:16px 0 4px;padding-top:10px;border-top:1px solid #c9ba98;text-align:center;color:#7a6a55}
 .estate-colophon-link{color:#33241a}
+
+/* The night scheme (Style of Record, ruled 2027-01-02): the grouped
+   footer's colours mapped by role, so every Record page that goes
+   dark takes its footer with it. The ribbon is crimson ground with
+   gold lettering in both schemes and needs no block. */
+@media (prefers-color-scheme: dark){
+.estate-footer{border-top-color:#8a7a58;color:#f7f1e1}
+.estate-footer-title{color:#b39b72;border-bottom-color:#8a7a58}
+.estate-footer-link{color:#f7f1e1}
+.estate-colophon{border-top-color:#8a7a58;color:#b39b72}
+.estate-colophon-link{color:#f7f1e1}
+}
