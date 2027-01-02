@@ -56,7 +56,9 @@ in this repo only in `assets/css/style.scss` (see Kit status).
 - Photo: 132×132px circle, 3px or border plus a 1.5px gules outline
   offset 3px.
 - Name: 36px Tobacco Serif, gules, `white-space: nowrap`.
-- Ornament: four fusil glyphs (`◆`) in or, letter-spacing .55em; rule
+- Ornament: four fusils in or, drawn as inline SVG at 3:1 (9×27px,
+  four straight edges — never the `◆` text glyph, whose proportions
+  are the font's, not the fusil's; ruled 2027-01-01), gap 13px; rule
   1.5px or, width 62%.
 - Links: gules text, no underline, 1px or bottom border; separators in
   Record border colour.
