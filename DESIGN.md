@@ -39,7 +39,7 @@ in this repo only in `assets/css/style.scss` (see Kit status).
 - **Georgia** stack (`Georgia, 'Times New Roman', serif`) — `body` text.
 - The raised C is the kit's `.mc` span
   (`.mc{font-size:.44em;position:relative;top:-.72em;margin-right:-.14em}`),
-  used in the band (`ROBERT MᶜATEE`) and the name (`Robert MᶜAtee`).
+  used in the band and the name (both `Robert MᶜAtee`).
   `<title>` and meta use the ᶜ character itself.
 
 ## Load-bearing layout rules (as coded)
@@ -47,11 +47,12 @@ in this repo only in `assets/css/style.scss` (see Kit status).
 - `.card`: max-width 430px, centred, `min-height: 100vh`, tile ground on
   the paper body — a single calling-card column at every width.
 - `.band`: the card's own top band — gules ground, or text, Tobacco Serif,
-  13.5px, padding 7px 14px, name letter-spaced .14em. It carries the name
+  15.5px, padding 12px 14px, name letter-spaced .02em. It carries the name
   only: no Projects / The Log stops. It is local CSS in `index.html`,
-  styled with the same values as the kit ribbon, and it is not the
-  estate ribbon (no `data-estate-ribbon` placeholder, `estate.js` is
-  not loaded).
+  styled with the same values as the kit ribbon (the two were brought
+  onto the taller band and the mixed-case name together, on Robert's
+  ruling of 2027-01-01), and it is not the estate ribbon (no
+  `data-estate-ribbon` placeholder, `estate.js` is not loaded).
 - Photo: 132×132px circle, 3px or border plus a 1.5px gules outline
   offset 3px.
 - Name: 36px Tobacco Serif, gules, `white-space: nowrap`.
