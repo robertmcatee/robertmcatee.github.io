@@ -78,18 +78,23 @@ in this repo only in `assets/css/style.scss` (see Kit status).
   links to `/robert-mcatee.vcf` with the `download` attribute: gules
   ground, or text (the band's pairing), Tobacco Serif, 15px, padding
   11px 22px, square corners, no border. The text link reads `Email`
-  and points to `mailto:robert@robertmcatee.net`, styled as the links
+  and points to `mailto:contact@robertmcatee.net`, styled as the links
   rows are (gules text, 1px or bottom border).
 - The vCard: `robert-mcatee.vcf` at the repo root, vCard 3.0, CRLF
   line endings. Name Robert McAtee; title "Technology executive in the
-  federal judiciary"; email robert@robertmcatee.net; URL
+  federal judiciary"; email contact@robertmcatee.net; URL
   https://robertmcatee.net/; photo by URI
   (https://avatars.githubusercontent.com/u/5986785); address locality
   San Antonio, TX, USA, no street; the four profiles (X, LinkedIn,
   GitHub, Facebook) as `itemN.URL` entries with `X-ABLabel`s, at the
   same hrefs the links rows carry.
-- QR block: 104×104px, `/qr-code.png`. Hidden at viewport widths of
-  640px and below; shown above 640px, and always shown in print.
+- QR block: 104×104px, `/qr-code.png`, visible at every width. Its
+  purpose is in-person: Robert pulls the page up on his own phone and
+  shows the code to others, whose phones scan it off his screen. It
+  therefore encodes the vCard —
+  `https://robertmcatee.net/robert-mcatee.vcf` — so one scan offers to
+  add him as a contact. The PNG is generated at 512×512 or larger with
+  a proper quiet zone, well above its 104px display size.
 - `.foot`: the motto `INCEPTO NE DESISTAM` alone — Tobacco Serif, muted,
   13px, letter-spacing .14em, over a 1px Record-border top rule.
   `margin-top: auto` pins it to the bottom of the full-height card on
