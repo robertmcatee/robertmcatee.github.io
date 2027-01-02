@@ -1,5 +1,5 @@
 <div class="vcard" id="hcard-Robert-McAtee">
-    <img class="photo" src="https://avatars.githubusercontent.com/u/5986785" alt="A picture of Robert MᶜAtee" width="200" height="200" align="" style="padding:0.4rem" />
+    <img class="photo" src="https://robertmcatee.net/portrait-264.jpg" alt="A picture of Robert MᶜAtee" width="200" height="200" align="" style="padding:0.4rem" />
     <div class="fn n">
         <span class="honorific-prefix">Honorable</span>
         <div style="display:block;">
