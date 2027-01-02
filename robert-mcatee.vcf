@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:3.0
+N:McAtee;Robert;;;
+FN:Robert McAtee
+TITLE:Technology executive in the federal judiciary
+EMAIL;TYPE=INTERNET:robert@robertmcatee.net
+URL:https://robertmcatee.net/
+PHOTO;VALUE=URI:https://avatars.githubusercontent.com/u/5986785
+ADR;TYPE=HOME:;;;San Antonio;TX;;USA
+item1.URL:https://x.com/RobertMcAtee
+item1.X-ABLabel:X
+item2.URL:https://www.linkedin.com/in/robertmcatee
+item2.X-ABLabel:LinkedIn
+item3.URL:https://github.com/robertmcatee
+item3.X-ABLabel:GitHub
+item4.URL:https://facebook.com/RobertTMcAtee
+item4.X-ABLabel:Facebook
+END:VCARD

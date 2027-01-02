@@ -9,13 +9,15 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f7f1e1;font-family:Georgia,'Times New Roman',serif;color:#33241a}
-.card{max-width:430px;margin:0 auto;background:#fdfaf1;min-height:100vh}
+.card{max-width:430px;margin:0 auto;background:#fdfaf1;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 .band{background:#86160E;color:#BC8A4A;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;display:flex;justify-content:space-between;align-items:center;padding:12px 14px;font-size:15.5px;line-height:1.4}
 .band .nm{letter-spacing:.02em}
 .body{padding:28px 24px 22px;text-align:center}
 .photo{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid #BC8A4A;outline:1.5px solid #86160E;outline-offset:3px;margin:2px auto 14px;display:block}
 .name{font-family:'Tobacco Serif',Georgia,serif;font-size:36px;letter-spacing:.04em;color:#86160E;margin:0;white-space:nowrap}
 .handle{color:#7a6a55;font-size:14px;margin:4px 0 0;letter-spacing:.06em}
+.handle a{color:#7a6a55;text-decoration:none}
+.handle a:hover{text-decoration:underline}
 .fusils{display:flex;justify-content:center;gap:13px;margin:14px 0 4px}
 .rule{border:none;border-top:1.5px solid #BC8A4A;margin:12px auto;width:62%}
 .title{font-size:16.5px;line-height:1.5;margin:10px 0 2px}
@@ -23,9 +25,15 @@ body{margin:0;background:#f7f1e1;font-family:Georgia,'Times New Roman',serif;col
 .links{margin:18px 0 4px;font-size:15px;line-height:2}
 .links a{color:#86160E;text-decoration:none;border-bottom:1px solid #BC8A4A;padding-bottom:1px}
 .links .sep{color:#c9ba98;padding:0 7px}
+.action{display:flex;justify-content:center;align-items:center;margin:18px 0 0;font-size:15px}
+.action .btn{background:#86160E;color:#BC8A4A;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;font-size:15px;padding:11px 22px;border:none;border-radius:0;text-decoration:none}
+.action .sep{color:#c9ba98;padding:0 7px}
+.action .email{color:#86160E;text-decoration:none;border-bottom:1px solid #BC8A4A;padding-bottom:1px}
 .qr{margin:16px auto 6px;width:104px;height:104px}
 .qr img{width:100%;height:100%;display:block}
-.foot{border-top:1px solid #c9ba98;margin:16px 18px 0;padding:9px 0 14px;text-align:center;color:#7a6a55;font-size:12.5px;letter-spacing:.14em;font-family:'Tobacco Serif',Georgia,serif}
+@media (max-width:640px){.qr{display:none}}
+@media print{.qr{display:block}}
+.foot{border-top:1px solid #c9ba98;margin:auto 18px 0;padding:9px 0 14px;text-align:center;color:#7a6a55;font-size:13px;letter-spacing:.14em;font-family:'Tobacco Serif',Georgia,serif}
 </style>
 </head>
 <body>
@@ -34,14 +42,17 @@ body{margin:0;background:#f7f1e1;font-family:Georgia,'Times New Roman',serif;col
   <div class="body">
     <img class="photo" src="https://avatars.githubusercontent.com/u/5986785" alt="Robert MᶜAtee">
     <p class="name">Robert M<span class="mc">C</span>Atee</p>
-    <p class="handle">@RobertMcAtee</p>
+    <p class="handle"><a href="https://x.com/RobertMcAtee">@RobertMcAtee</a></p>
     <div class="fusils"><svg width="9" height="27" viewBox="0 0 9 27" aria-hidden="true"><polygon points="4.5,0 9,13.5 4.5,27 0,13.5" fill="#BC8A4A"/></svg><svg width="9" height="27" viewBox="0 0 9 27" aria-hidden="true"><polygon points="4.5,0 9,13.5 4.5,27 0,13.5" fill="#BC8A4A"/></svg><svg width="9" height="27" viewBox="0 0 9 27" aria-hidden="true"><polygon points="4.5,0 9,13.5 4.5,27 0,13.5" fill="#BC8A4A"/></svg><svg width="9" height="27" viewBox="0 0 9 27" aria-hidden="true"><polygon points="4.5,0 9,13.5 4.5,27 0,13.5" fill="#BC8A4A"/></svg></div>
     <hr class="rule">
     <p class="title">Software engineer. Technology executive<br>in the federal judiciary.</p>
     <p class="place">San Antonio, Texas, USA</p>
     <div class="links">
-      <a href="https://x.com/RobertMcAtee">&#120143;</a><span class="sep">&middot;</span><a href="https://www.linkedin.com/in/robertmcatee">LinkedIn</a><span class="sep">&middot;</span><a href="https://github.com/robertmcatee">GitHub</a><span class="sep">&middot;</span><a href="https://facebook.com/RobertTMcAtee">Facebook</a><br>
+      <a href="https://x.com/RobertMcAtee">X</a><span class="sep">&middot;</span><a href="https://www.linkedin.com/in/robertmcatee">LinkedIn</a><span class="sep">&middot;</span><a href="https://github.com/robertmcatee">GitHub</a><span class="sep">&middot;</span><a href="https://facebook.com/RobertTMcAtee">Facebook</a><br>
       <a href="https://robertmcatee.net/projects/">Projects</a><span class="sep">&middot;</span><a href="https://robertmcatee.net/log/">The Log</a><span class="sep">&middot;</span><a href="https://robertmcatee.net/tobacco/">Tobacco Serif</a>
+    </div>
+    <div class="action">
+      <a class="btn" href="/robert-mcatee.vcf" download>Save contact</a><span class="sep">&middot;</span><a class="email" href="mailto:robert@robertmcatee.net">Email</a>
     </div>
     <div class="qr"><img src="/qr-code.png" alt="QR code for robertmcatee.net"></div>
   </div>
