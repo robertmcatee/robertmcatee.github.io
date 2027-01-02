@@ -69,9 +69,9 @@ in this repo only in `assets/css/style.scss` (see Kit status).
   1.5px or, width 62%.
 - Links: gules text, no underline, 1px or bottom border; separators in
   Record border colour. All seven destinations are text links — no
-  pills or chips. The X destination's label is the plain letter `X` set
-  in the page's face, like the other word labels (never the `𝕏`
-  glyph).
+  pills or chips. The X destination's label is the `𝕏` logo character
+  (&#120143;), not the plain letter — Robert's ruling 2027-01-01,
+  reversing the plain-letter change made earlier the same day.
 - Action row: after the links block, before the QR block — the page's
   one button beside one text link, separated by the same middot
   separator the links rows use. The button reads `Save contact` and
