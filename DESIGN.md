@@ -57,7 +57,12 @@ in this repo only in `assets/css/style.scss` (see Kit status).
   ruling of 2027-01-01), and it is not the estate ribbon (no
   `data-estate-ribbon` placeholder, `estate.js` is not loaded).
 - Photo: 132×132px circle, 3px or border plus a 1.5px gules outline
-  offset 3px.
+  offset 3px. The portrait is self-hosted: `portrait-132.jpg` and
+  `portrait-264.jpg` at the repo root (mechanical resizes of Robert's
+  portrait, 132×132 and 264×264), served through a `srcset`
+  (`132w`/`264w`, `sizes="132px"`) with `width="132" height="132"`
+  on the `img` — the layout does not shift while it loads, and the
+  page no longer depends on GitHub's avatar CDN.
 - Name: 36px Tobacco Serif, gules, `white-space: nowrap`.
 - Handle: `@RobertMcAtee` under the name — Record muted, 14px,
   letter-spacing .06em. It is a link to the X profile
@@ -84,10 +89,27 @@ in this repo only in `assets/css/style.scss` (see Kit status).
   line endings. Name Robert McAtee; title "Technology executive in the
   federal judiciary"; email contact@robertmcatee.net; URL
   https://robertmcatee.net/; photo by URI
-  (https://avatars.githubusercontent.com/u/5986785); address locality
+  (https://robertmcatee.net/portrait-264.jpg — the self-hosted
+  portrait, not the GitHub avatar); address locality
   San Antonio, TX, USA, no street; the four profiles (X, LinkedIn,
   GitHub, Facebook) as `itemN.URL` entries with `X-ABLabel`s, at the
   same hrefs the links rows carry.
+- Head furniture: `theme-color` is the livery gules (`#86160E`), so
+  the browser chrome wears the livery. Share tags mirror the title
+  and the meta description: Open Graph (`og:title`, `og:description`,
+  `og:type` website, `og:url` https://robertmcatee.net/, `og:image`
+  the hosted `portrait-264.jpg` as an absolute URL with its 264×264
+  size declared in `og:image:width`/`og:image:height`) and the
+  Twitter mirrors (`twitter:card` summary, `twitter:title`,
+  `twitter:description`, `twitter:image`).
+- Icons: drawn from the page's own ornament — a gold fusil
+  (`#BC8A4A`) centred on a crimson ground (`#86160E`), the fusil at
+  3:1 as in the ornament row. `favicon.svg` (64×64 viewBox, fusil
+  points `32,6 41,32 32,58 23,32` — 52 tall × 18 wide),
+  `favicon.ico` (the same drawing rendered at 16/32/48px), and
+  `apple-touch-icon.png` (180×180, full-bleed crimson, no
+  transparency — iOS rounds the corners itself), all three declared
+  in the head.
 - QR block: 104×104px, `/qr-code.png`, visible at every width. Its
   purpose is in-person: Robert pulls the page up on his own phone and
   shows the code to others, whose phones scan it off his screen. It
