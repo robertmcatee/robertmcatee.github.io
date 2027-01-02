@@ -15,8 +15,8 @@ footer**; from the kit it takes fonts and the `.mc` raised-C only.
 
 | Token / role | Value | Use |
 |---|---|---|
-| Livery gules | `#86160E` | Top band ground, name, link text, photo outline |
-| Livery or (gold) | `#BC8A4A` | Band text, photo border, fusils, rule, link underlines |
+| Livery gules | `#86160E` | Top band ground, name, link text, photo outline, Save contact button ground |
+| Livery or (gold) | `#BC8A4A` | Band text, photo border, fusils, rule, link underlines, Save contact button text |
 | Record paper | `#f7f1e1` | `body` ground |
 | Record tile | `#fdfaf1` | `.card` ground |
 | Record ink | `#33241a` | `body` text |
@@ -34,8 +34,8 @@ in this repo only in `assets/css/style.scss` (see Kit status).
 - **Tobacco Serif** — from the kit only: `index.html` links
   `/assets/estate/estate.css`, whose `@font-face` set serves WOFF2 first,
   then TTF, from `/assets/fonts/` (Regular, Italic, Bold, Bold Italic).
-  Used on the page for the band, the name, and the foot
-  (`'Tobacco Serif', Georgia, 'Times New Roman', serif`).
+  Used on the page for the band, the name, the Save contact button, and
+  the foot (`'Tobacco Serif', Georgia, 'Times New Roman', serif`).
 - **Georgia** stack (`Georgia, 'Times New Roman', serif`) — `body` text.
 - The raised C is the kit's `.mc` span
   (`.mc{font-size:.44em;position:relative;top:-.72em;margin-right:-.14em}`),
@@ -44,8 +44,11 @@ in this repo only in `assets/css/style.scss` (see Kit status).
 
 ## Load-bearing layout rules (as coded)
 
-- `.card`: max-width 430px, centred, `min-height: 100vh`, tile ground on
-  the paper body — a single calling-card column at every width.
+- `.card`: max-width 430px, centred, a flex column
+  (`display: flex; flex-direction: column`), `min-height: 100vh` with a
+  `min-height: 100dvh` line after it, tile ground on the paper body — a
+  single calling-card column at every width, full height so the foot
+  can pin to the bottom (below).
 - `.band`: the card's own top band — gules ground, or text, Tobacco Serif,
   15.5px, padding 12px 14px, name letter-spaced .02em. It carries the name
   only: no Projects / The Log stops. It is local CSS in `index.html`,
@@ -56,16 +59,42 @@ in this repo only in `assets/css/style.scss` (see Kit status).
 - Photo: 132×132px circle, 3px or border plus a 1.5px gules outline
   offset 3px.
 - Name: 36px Tobacco Serif, gules, `white-space: nowrap`.
+- Handle: `@RobertMcAtee` under the name — Record muted, 14px,
+  letter-spacing .06em. It is a link to the X profile
+  (https://x.com/RobertMcAtee), in the same muted colour, with no
+  underline except on hover.
 - Ornament: four fusils in or, drawn as inline SVG at 3:1 (9×27px,
   four straight edges — never the `◆` text glyph, whose proportions
   are the font's, not the fusil's; ruled 2027-01-01), gap 13px; rule
   1.5px or, width 62%.
 - Links: gules text, no underline, 1px or bottom border; separators in
-  Record border colour.
-- QR block: 104×104px, `/qr-code.png`.
+  Record border colour. All seven destinations are text links — no
+  pills or chips. The X destination's label is the plain letter `X` set
+  in the page's face, like the other word labels (never the `𝕏`
+  glyph).
+- Action row: after the links block, before the QR block — the page's
+  one button beside one text link, separated by the same middot
+  separator the links rows use. The button reads `Save contact` and
+  links to `/robert-mcatee.vcf` with the `download` attribute: gules
+  ground, or text (the band's pairing), Tobacco Serif, 15px, padding
+  11px 22px, square corners, no border. The text link reads `Email`
+  and points to `mailto:robert@robertmcatee.net`, styled as the links
+  rows are (gules text, 1px or bottom border).
+- The vCard: `robert-mcatee.vcf` at the repo root, vCard 3.0, CRLF
+  line endings. Name Robert McAtee; title "Technology executive in the
+  federal judiciary"; email robert@robertmcatee.net; URL
+  https://robertmcatee.net/; photo by URI
+  (https://avatars.githubusercontent.com/u/5986785); address locality
+  San Antonio, TX, USA, no street; the four profiles (X, LinkedIn,
+  GitHub, Facebook) as `itemN.URL` entries with `X-ABLabel`s, at the
+  same hrefs the links rows carry.
+- QR block: 104×104px, `/qr-code.png`. Hidden at viewport widths of
+  640px and below; shown above 640px, and always shown in print.
 - `.foot`: the motto `INCEPTO NE DESISTAM` alone — Tobacco Serif, muted,
-  12.5px, letter-spacing .14em, over a 1px Record-border top rule. This is
-  the card's own foot, not the grouped footer map.
+  13px, letter-spacing .14em, over a 1px Record-border top rule.
+  `margin-top: auto` pins it to the bottom of the full-height card on
+  tall screens. This is the card's own foot, not the grouped footer
+  map.
 
 ## Kit status
 
